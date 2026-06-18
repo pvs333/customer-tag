@@ -2,11 +2,14 @@
   "name": "customertag",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://pvs333.github.io/customer-tag/",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "lucide-react": "^0.294.0",
